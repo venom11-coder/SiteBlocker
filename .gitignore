@@ -1,0 +1,5 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+focusshield_state.txt
